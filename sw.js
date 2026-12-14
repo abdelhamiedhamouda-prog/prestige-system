@@ -1,6 +1,6 @@
 /* Service worker خاص بسيستم بريستيج — أوفلاين مستقل تمامًا عن حاسبة السرايا.
    الشبكة الأول للصفحة (عشان التحديثات توصل)، ولو مفيش شبكة يفتح آخر نسخة محفوظة. */
-const CACHE = "prestige-2026-12-14-2";
+const CACHE = "prestige-2026-12-14-3";
 const ASSETS = ["./", "index.html", "manifest.webmanifest", "icon-512.png"];
 
 self.addEventListener("install", (e) => {
